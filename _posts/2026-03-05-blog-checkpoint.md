@@ -4,7 +4,7 @@ description: "Trzy osie rozwoju bloga – workflow publikacyjny, symulacje inży
 date: 2026-03-05 07:00:00 +0100
 categories: [Blog Jekyll]
 tags: [roadmapa, symulacje, embedded, iot]
-pin: true
+pin: false
 ---
 
 Po opublikowaniu 25 wpisów zarysowały się trzy osie tematyczne tego bloga:
