@@ -12,6 +12,7 @@ Układ wykonany jest na płytce stykowej (breadboard) i zasilany z akumulatora. 
 
 
 ![Działający system pomiarowy](/assets/posts/stm32-oled-bme280-measurement-system/photos/framed/breadboard-01-prototype-closeup.webp)
+*Uruchomiony układ z mikrokontrolerem STM32, wyświetlaczem OLED i czujnikiem BME280.*
 
 ---
 
@@ -27,6 +28,7 @@ Przetwornica wytwarza napięcie 5 V, z którego zasilana jest płytka Nucleo. Cz
 Napięcie z przetwornicy podawane jest na pin 5V (nie VIN). Pin 5V umożliwia zasilanie płytki Nucleo bezpośrednio stabilizowanym napięciem 5 V, które dostarcza przetwornica. Wejście VIN wymaga wyższego napięcia, ponieważ jest ono doprowadzane do stabilizatora 5 V znajdującego się na płytce Nucleo.
 
 ![Schemat blokowy układu](/assets/posts/stm32-oled-bme280-measurement-system/figs-tex/stm32-block-diagram.svg)
+*Schemat blokowy układu.*
 
 Na płytce zamontowane są również przyciski i diody LED, których obsługa programowa nie wchodzi w zakres tego etapu.
 
