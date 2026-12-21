@@ -3,7 +3,7 @@ title: "Strona internetowa projektu KLASTER+"
 date: 2026-09-03 07:00:00 +0200
 categories: [Projekty, KLASTER+]
 tags: [KLASTER+, jekyll, GitHub Pages]
-pin: true
+pin: false
 ---
 
 Na bazie architektury i kodu mojego bloga opracowałem i uruchomiłem stronę internetową projektu **KLASTER+**.
