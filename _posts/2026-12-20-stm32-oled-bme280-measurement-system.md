@@ -77,6 +77,8 @@ Moduł BME280 wymagał przylutowania złącza pinowego przed umieszczeniem na p�
 Schemat obejmuje układ zasilania, płytkę Nucleo, OLED i BME280.
 
 ![Schemat elektryczny układu](/assets/posts/stm32-oled-bme280-measurement-system/figs-tex/stm32-circuit-diagram.svg)
+*Schemat elektryczny układu.*
+
 
 ### 1. Zasilanie
 
