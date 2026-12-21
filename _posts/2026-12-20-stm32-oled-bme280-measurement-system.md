@@ -42,16 +42,15 @@ BOM (ang. *Bill of Materials*) obejmuje elementy przygotowane do budowy prototyp
 | --: | --- | --- | --: |
 | 1 | Płytka mikrokontrolera | ST NUCLEO-G431KB | 1 |
 | 2 | Czujnik temperatury, wilgotności i ciśnienia | BME280, I2C/SPI, 3,3 V | 1 |
-| 3 | Wyświetlacz OLED | 1,3″, 128 × 64 px, I2C, 4-pin, prawdopodobnie SH1106 | 1 |
+| 3 | Wyświetlacz OLED | 1,3″, 128 × 64 px, I2C, 4-pin | 1 |
 | 4 | Moduł ładowania akumulatora z zabezpieczeniem | TP4056 | 1 |
 | 5 | Przetwornica DC/DC buck-boost | Pololu S7V8F5, 5 V | 1 |
 | 6 | Akumulator Li-Po | Akyga LP475085, 3,7 V, 2500 mAh | 1 |
 | 7 | Płytka stykowa przezroczysta | Breadboard 800 pinów | 1 |
-| 8 | Przyciski monostabilne | Tact switch | 4 |
-| 9 | Kondensatory o niskiej rezystancji szeregowej (Low ESR) | 470 µF / 25 V | |
-| 10 | Rezystory podciągające I2C | 10 kΩ | 2 |
-| 11 | Złącze śrubowe | Dwutorowe | 1 |
-| 12 | Przewody połączeniowe | Jumper wires | wg potrzeb |
+| 8 | Kondensatory Low ESR | 470 µF / 25 V | 2 |
+| 9 | Rezystory podciągające I2C | 10 kΩ | 2 |
+| 10 | Złącze śrubowe | Dwutorowe | 1 |
+| 11 | Przewody połączeniowe | Jumper wires | pudełko |
 
 Kondensatory ESR nie są jeszcze podłączone w układzie pokazanym na zdjęciach.
 
@@ -77,7 +76,7 @@ Moduł BME280 wymagał przylutowania złącza pinowego przed umieszczeniem na p�
 Schemat obejmuje układ zasilania, płytkę Nucleo, OLED i BME280.
 
 ![Schemat elektryczny układu](/assets/posts/stm32-oled-bme280-measurement-system/figs-tex/stm32-circuit-diagram.svg)
-*Schemat elektryczny układu.*
+*Schemat elektryczny.*
 
 
 ### 1. Zasilanie
